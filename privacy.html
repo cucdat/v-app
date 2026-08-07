@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — V.</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0 auto; padding: 2.5rem 1.25rem 5rem; max-width: 42rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+    color: #1b1b1f; background: #fff;
+  }
+  h1 { font-size: 1.85rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.2rem; margin: 2.25rem 0 .6rem; }
+  h3 { font-size: 1rem; margin: 1.5rem 0 .4rem; }
+  .updated { color: #5c5c66; margin: 0 0 2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid #e3e3e8; vertical-align: top; }
+  th { font-weight: 600; }
+  code { background: #f1f1f4; padding: .1em .35em; border-radius: 3px; font-size: .9em; }
+  .lede { font-size: 1.05rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .3rem 0; }
+  a { color: #0b5fd0; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6ea; background: #131316; }
+    .updated { color: #a0a0aa; }
+    th, td { border-bottom-color: #2c2c33; }
+    code { background: #232329; }
+    a { color: #7cb0ff; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy for V.</h1>
+<p class="updated">Last updated: 6 August 2026</p>
+
+<p class="lede">V. (&ldquo;the app&rdquo;) is an alarm clock with an ambient
+desk pet, published by Nguyen Quoc Viet. This policy describes exactly what V.
+does with data on your phone. It is short because V. does very little.</p>
+
+<h2>The short version</h2>
+<p><strong>V. does not collect, transmit, or share any personal data.</strong>
+There is no account, no cloud, no analytics, no advertising, and no tracking of
+any kind. Everything V. knows about you stays on your device and is deleted
+when you uninstall it.</p>
+<p>The app makes exactly one kind of network request, described under
+<a href="#network">Network access</a> below: a purchase check to Google Play.</p>
+
+<h2>What V. stores on your device</h2>
+<p>All of it lives in a local database (Hive) in the app&rsquo;s private
+storage. None of it is transmitted anywhere.</p>
+<table>
+  <tr><th>What</th><th>Why</th></tr>
+  <tr><td>Your alarms, wake sounds, missions and bedtime</td><td>To wake you up</td></tr>
+  <tr><td>Your pet&rsquo;s energy, mood and bond</td><td>To keep the character consistent between sessions</td></tr>
+  <tr><td>Your settings, including which sensors you enabled</td><td>To remember your choices</td></tr>
+  <tr><td>Sleep history &mdash; one number per minute, up to 90 nights</td><td>To show your sleep score and trend</td></tr>
+  <tr><td>Whether you purchased V. Plus</td><td>To unlock the paid features</td></tr>
+</table>
+<p>Uninstalling V. deletes all of it. There is no copy anywhere else. If your
+phone has Android&rsquo;s automatic backup enabled, Android may include this
+data in your own Google account backup &mdash; that is Android&rsquo;s backup
+system, not ours, and we never see it.</p>
+
+<h2>Sensors, and what V. does with them</h2>
+<p>Every sensor below is <strong>optional</strong>. You can refuse any
+permission, or turn any sensor off later in Settings; V. keeps working without
+it.</p>
+
+<h3>Microphone &mdash; optional</h3>
+<p>Used to measure <strong>how loud the room is</strong> &mdash; a single
+volume number, like the bar on a sound level meter, so V. can react to a clap
+or notice music.</p>
+<p><strong>Audio is never recorded, never stored, never transcribed, and never
+transmitted.</strong> V. cannot tell what you say, only how loud it is. No
+audio ever leaves your device because no audio is ever kept, even momentarily
+as a file.</p>
+
+<h3>Camera &mdash; optional, off by default</h3>
+<p>You must turn the camera on yourself; it is off when you install V. When it
+is on it does two things and nothing else:</p>
+<ul>
+  <li><strong>Movement detection.</strong> Each low-resolution frame is reduced
+      to a single brightness-change number and then discarded.</li>
+  <li><strong>Face signals</strong> (a sub-toggle you can turn off): noticing
+      that <em>a</em> face is present, and whether it is smiling.</li>
+</ul>
+<p>Face detection runs <strong>entirely on your device</strong>, using a model
+bundled inside the app &mdash; nothing is downloaded and nothing is uploaded.
+It detects only that a face exists and a smile probability. <strong>It cannot
+identify you or anyone else</strong>, it does not recognise or distinguish
+faces, and there is no emotion model beyond &ldquo;smiling or not&rdquo;.</p>
+<p><strong>No photo or video is ever saved, encoded, or transmitted.</strong>
+Frames are held in memory for the moment it takes to compute those numbers,
+then thrown away.</p>
+
+<h3>Physical activity &mdash; optional, only for Mattress mode</h3>
+<p>If you turn on <strong>Mattress mode</strong>, Android requires the
+&ldquo;Physical activity&rdquo; permission before V. may keep a sleep-tracking
+service running overnight.</p>
+<p>V. uses it only to keep reading the phone&rsquo;s own
+<strong>accelerometer</strong> while the screen is off. It does not use
+Google&rsquo;s activity-recognition service, does not count steps, and does not
+read any fitness or health data from your phone or any other app. During a
+mattress-mode night the microphone and camera are <strong>stopped</strong>
+&mdash; nothing is listening or watching in the dark.</p>
+
+<h3>Motion and light sensors &mdash; optional</h3>
+<p>The accelerometer (so V. reacts to being picked up or shaken, and to
+estimate how settled a night was) and the ambient light sensor on Android (so
+V. dims in a dark room). Readings are used in the moment and are not stored,
+apart from the one-number-per-minute sleep record described above.</p>
+
+<h3>Notifications and alarms</h3>
+<p>V. asks to post notifications so your alarms can actually ring, and uses
+Android&rsquo;s exact-alarm capability so they ring at the time you set rather
+than whenever the system finds convenient. <strong>If you deny notification
+permission, your alarms cannot ring</strong> &mdash; V. will tell you so on the
+Alarms screen rather than pretending they are set.</p>
+
+<h2>Sleep data</h2>
+<p>Sleep tracking is optional and off unless you turn it on.</p>
+<p>When it runs, V. stores <strong>one number between 0 and 1 per
+minute</strong>, representing how much the phone moved. That is the entire
+record. No raw sensor data is kept, nothing is recorded through the microphone,
+and V. keeps at most 90 nights, discarding older ones automatically.</p>
+<p><strong>Sleep figures in V. are estimates for general wellness interest
+only.</strong> They are not a medical or health measurement, are not a
+diagnosis, and must not be used as one. V. is not a medical device.</p>
+
+<h2 id="network">Network access</h2>
+<p>V. requests the <code>INTERNET</code> permission for one reason:
+<strong>Google Play Billing</strong>.</p>
+<p>Once per launch, V. asks Google Play whether your Google account already
+owns the V. Plus purchase, so that reinstalling the app restores what you paid
+for without hunting for a &ldquo;Restore&rdquo; button. This request:</p>
+<ul>
+  <li>carries <strong>no payload</strong> and no identifier created by us;</li>
+  <li>can only ever <strong>unlock</strong> features, never remove them;</li>
+  <li>is handled entirely by Google Play&rsquo;s billing library.</li>
+</ul>
+<p>There is no other network traffic. No sync, no telemetry, no crash
+reporting, no advertising SDK, no AI or language-model service, and no
+background requests of any kind. V. works fully offline apart from that one
+check, and a phone with no signal keeps everything you have paid for.</p>
+<p>Purchases are processed by <strong>Google Play</strong>, not by us. We never
+see or receive your payment details. Google&rsquo;s handling of that
+transaction is covered by
+<a href="https://policies.google.com/privacy">Google&rsquo;s Privacy
+Policy</a>. We operate no server and have no database; there is nothing for us
+to store a purchase in beyond the flag on your own device.</p>
+
+<h2>What V. does NOT do</h2>
+<p>To be explicit, V. contains no code that:</p>
+<ul>
+  <li>creates an account or asks for your name, email, or phone number;</li>
+  <li>collects, transmits, or sells personal data;</li>
+  <li>shows advertisements or contains an advertising SDK;</li>
+  <li>tracks you across apps or websites, or builds any profile of you;</li>
+  <li>uploads audio, images, video, location, contacts, or usage analytics;</li>
+  <li>sends anything to a language model or AI service.</li>
+</ul>
+<p>V. does not request location permission and cannot determine your
+location.</p>
+
+<h2>Children</h2>
+<p>V. is not directed at children and does not knowingly collect any data from
+anyone, of any age &mdash; because it does not collect data at all.</p>
+
+<h2>Your choices</h2>
+<ul>
+  <li><strong>Refuse or revoke any permission</strong> in Android Settings
+      &rarr; Apps &rarr; V. &rarr; Permissions. That sensing turns off;
+      everything else keeps working.</li>
+  <li><strong>Turn any sensor off</strong> inside V.&rsquo;s own Settings
+      screen.</li>
+  <li><strong>Delete everything</strong> by uninstalling V., or reset the pet
+      from Settings.</li>
+</ul>
+<p>Because we hold no data about you on any server, there is nothing for us to
+export or delete on request &mdash; and no way for us to identify you if you
+asked.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the &ldquo;Last updated&rdquo; date above will
+change with it, and the revised policy will be published at the same
+address.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or about V.:</p>
+<p><strong><a href="mailto:vietnguyen0717@gmail.com">vietnguyen0717@gmail.com</a></strong></p>
+<!--
+  Deliberately a placeholder: this page lives at a permanent public URL, so
+  which address to expose is the owner's decision. Play also requires a contact
+  email on the listing itself. A dedicated address beats a personal one.
+-->
+
+</body>
+</html>
