@@ -36,7 +36,7 @@
 <body>
 
 <h1>Privacy Policy for V.</h1>
-<p class="updated">Last updated: 6 August 2026</p>
+<p class="updated">Last updated: 5 December 2026</p>
 
 <p class="lede">V. (&ldquo;the app&rdquo;) is an alarm clock with an ambient
 desk pet, published by Nguyen Quoc Viet. This policy describes exactly what V.
@@ -58,7 +58,7 @@ storage. None of it is transmitted anywhere.</p>
   <tr><td>Your alarms, wake sounds, missions and bedtime</td><td>To wake you up</td></tr>
   <tr><td>Your pet&rsquo;s energy, mood and bond</td><td>To keep the character consistent between sessions</td></tr>
   <tr><td>Your settings, including which sensors you enabled</td><td>To remember your choices</td></tr>
-  <tr><td>Sleep history &mdash; one number per minute, up to 90 nights</td><td>To show your sleep score and trend</td></tr>
+  <tr><td>Your mornings &mdash; for each alarm V. rang: the time it rang, each time you pressed Snooze, and when you pressed Stop; up to 90</td><td>To show you the morning report and the trend across mornings</td></tr>
   <tr><td>Whether you purchased V. Plus</td><td>To unlock the paid features</td></tr>
 </table>
 <p>Uninstalling V. deletes all of it. There is no copy anywhere else. If your
@@ -72,13 +72,16 @@ permission, or turn any sensor off later in Settings; V. keeps working without
 it.</p>
 
 <h3>Microphone &mdash; optional</h3>
-<p>Used to measure <strong>how loud the room is</strong> &mdash; a single
-volume number, like the bar on a sound level meter, so V. can react to a clap
-or notice music.</p>
-<p><strong>Audio is never recorded, never stored, never transcribed, and never
-transmitted.</strong> V. cannot tell what you say, only how loud it is. No
-audio ever leaves your device because no audio is ever kept, even momentarily
-as a file.</p>
+<p>Used to notice two things: <strong>how loud the room is</strong>, and
+<strong>whether a sound is music</strong> &mdash; a song playing, someone
+singing or humming &mdash; so V. can react to a clap, or dance along.</p>
+<p>The music check is made by a small sound-recognition model (Google&rsquo;s
+YAMNet) that is built into the app and runs entirely on your phone. Each
+second or so of sound is checked in memory for those two things and thrown
+away immediately. <strong>Audio is never recorded, never stored, never
+transcribed, and never transmitted.</strong> V. can tell music from other
+sounds; it cannot tell what anyone says. No audio ever leaves your
+device because no audio is ever kept, not even as a file for a moment.</p>
 
 <h3>Camera &mdash; optional, off by default</h3>
 <p>You must turn the camera on yourself; it is off when you install V. When it
@@ -98,22 +101,12 @@ faces, and there is no emotion model beyond &ldquo;smiling or not&rdquo;.</p>
 Frames are held in memory for the moment it takes to compute those numbers,
 then thrown away.</p>
 
-<h3>Physical activity &mdash; optional, only for Mattress mode</h3>
-<p>If you turn on <strong>Mattress mode</strong>, Android requires the
-&ldquo;Physical activity&rdquo; permission before V. may keep a sleep-tracking
-service running overnight.</p>
-<p>V. uses it only to keep reading the phone&rsquo;s own
-<strong>accelerometer</strong> while the screen is off. It does not use
-Google&rsquo;s activity-recognition service, does not count steps, and does not
-read any fitness or health data from your phone or any other app. During a
-mattress-mode night the microphone and camera are <strong>stopped</strong>
-&mdash; nothing is listening or watching in the dark.</p>
-
 <h3>Motion and light sensors &mdash; optional</h3>
-<p>The accelerometer (so V. reacts to being picked up or shaken, and to
-estimate how settled a night was) and the ambient light sensor on Android (so
-V. dims in a dark room). Readings are used in the moment and are not stored,
-apart from the one-number-per-minute sleep record described above.</p>
+<p>The accelerometer (so V. reacts to being picked up or shaken, and for the
+shake wake-up mission) and the ambient light sensor on Android (so V. dims in
+a dark room). Readings are used in the moment and are never stored.</p>
+<p>V. does not ask for the &ldquo;Physical activity&rdquo; permission at
+all.</p>
 
 <h3>Notifications and alarms</h3>
 <p>V. asks to post notifications so your alarms can actually ring, and uses
@@ -121,16 +114,27 @@ Android&rsquo;s exact-alarm capability so they ring at the time you set rather
 than whenever the system finds convenient. <strong>If you deny notification
 permission, your alarms cannot ring</strong> &mdash; V. will tell you so on the
 Alarms screen rather than pretending they are set.</p>
+<p>If you choose one of your phone&rsquo;s own ringtones for an alarm, V.
+remembers which one (its name and where Android keeps it) and reads that sound
+file when the alarm rings, to play it. The file is not copied, changed or sent
+anywhere. V. needs no extra permission for this: you pick the ringtone in
+Android&rsquo;s own picker.</p>
 
-<h2>Sleep data</h2>
-<p>Sleep tracking is optional and off unless you turn it on.</p>
-<p>When it runs, V. stores <strong>one number between 0 and 1 per
-minute</strong>, representing how much the phone moved. That is the entire
-record. No raw sensor data is kept, nothing is recorded through the microphone,
-and V. keeps at most 90 nights, discarding older ones automatically.</p>
-<p><strong>Sleep figures in V. are estimates for general wellness interest
-only.</strong> They are not a medical or health measurement, are not a
-diagnosis, and must not be used as one. V. is not a medical device.</p>
+<h2>Your mornings</h2>
+<p><strong>V. does not track your sleep, and does not try.</strong> A phone standing on a bedside table cannot feel you move, so
+V. does not pretend to. There is no sleep score, no sleep stages, and nothing
+is estimated or inferred about your body.</p>
+<p>What V. records instead is what it genuinely observed about the alarms it
+rang: <strong>the time it rang, each time you pressed Snooze, and the time you
+pressed Stop.</strong> Four small facts per morning, all of them things you
+did with a button. V. keeps at most 90 mornings, discarding older ones
+automatically.</p>
+<p>No sensor is involved in any of it. If V. never saw an alarm turned off
+&mdash; you silenced it from the notification shade, or the phone restarted
+&mdash; that morning is stored with no get-up time rather than a guess at
+one.</p>
+<p>V. is not a health or medical device, collects no health or fitness data,
+and reads nothing from Health Connect or any other health app.</p>
 
 <h2 id="network">Network access</h2>
 <p>V. requests the <code>INTERNET</code> permission for one reason:
@@ -193,11 +197,6 @@ address.</p>
 <h2>Contact</h2>
 <p>Questions about this policy or about V.:</p>
 <p><strong><a href="mailto:vpet@agentmail.to">vpet@agentmail.to</a></strong></p>
-<!--
-  Deliberately a placeholder: this page lives at a permanent public URL, so
-  which address to expose is the owner's decision. Play also requires a contact
-  email on the listing itself. A dedicated address beats a personal one.
--->
 
 </body>
 </html>
